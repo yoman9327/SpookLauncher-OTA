@@ -1,0 +1,9 @@
+{
+  "versionCode": 41,
+  "versionName": "1.12.0",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.12.0/Zelig-v1.12.0.apk",
+  "size": 8962365,
+  "sha256": "61bf649ae8a5f2b3921faa95fc0e3b5482140c6f67d287537b07ff74a1efc8df",
+  "minSdk": 24,
+  "notes": "• 時速儀表板多了賽道、戰機、復古三種樣式\n• GPS 時速更即時\n• 多使用者：開車前選擇駕駛，各自保存配色與排版\n• 測速照相：可設定提醒時的音樂音量，新增美國本土資料，修正提醒後音樂沒有恢復\n• 自動更新"
+}
