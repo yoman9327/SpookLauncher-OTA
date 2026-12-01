@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
-  "versionName": "1.13.0",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.13.0/Zelig-v1.13.0.apk",
-  "size": 13446293,
-  "sha256": "7ea9b1e68746d097c9e036dfcfe977622991cfc4557856255d076f71f4243d9a",
+  "versionCode": 44,
+  "versionName": "1.13.1",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.13.1/Zelig-v1.13.1.apk",
+  "size": 13462673,
+  "sha256": "6588f4be61c9b0230b66eb46cb3fde95bdd8173d7bd9c8d9d6414218126fd38b",
   "minSdk": 24,
-  "notes": "• 新增油電卡片：能量流向與油電電池，OVERTAKE 是整台車的側面（只有部分 Toyota／Lexus 油電車能用，需開放 CANbus）\n• 胎壓：原廠車輛信息使用 Toyota 頁面的車（例如睿志誠 CAN 盒）直接讀到，不用確認\n• 使用說明書加上油電卡片"
+  "notes": "• 油電畫面效能改善：開著時不再拖慢車機，能量流動更順"
 }
