@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "1.13.1",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.13.1/Zelig-v1.13.1.apk",
-  "size": 13462673,
-  "sha256": "6588f4be61c9b0230b66eb46cb3fde95bdd8173d7bd9c8d9d6414218126fd38b",
+  "versionCode": 45,
+  "versionName": "1.14.0",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.14.0/Zelig-v1.14.0.apk",
+  "size": 13445237,
+  "sha256": "953d3d23fc1a1546106511f90cd32d786853db371041311e7e6a5f6ed78a8382",
   "minSdk": 24,
-  "notes": "• 油電畫面效能改善：開著時不再拖慢車機，能量流動更順"
+  "notes": "• 時速儀表板讀取原車車速與轉速（部分 Toyota／Lexus 車，需開放 CANbus）\n• 賽道、復古的橫條改為轉速，戰機、圓錶加上轉速\n• 油電卡片顯示續航里程\n• 介面設定 → 系統 → 座艙與車輛：新增「儀表板使用原車資料」\n• 說明書更新"
 }
