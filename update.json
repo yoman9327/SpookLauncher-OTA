@@ -1,9 +1,9 @@
 {
-  "versionCode": 45,
-  "versionName": "1.14.0",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.14.0/Zelig-v1.14.0.apk",
-  "size": 13445237,
-  "sha256": "953d3d23fc1a1546106511f90cd32d786853db371041311e7e6a5f6ed78a8382",
+  "versionCode": 47,
+  "versionName": "1.14.2",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.14.2/Zelig-v1.14.2.apk",
+  "size": 13446181,
+  "sha256": "64a3e439ec57c85024422835f11216f254e20f44ab08e3b870c34f42e6c97ea9",
   "minSdk": 24,
-  "notes": "• 時速儀表板讀取原車車速與轉速（部分 Toyota／Lexus 車，需開放 CANbus）\n• 賽道、復古的橫條改為轉速，戰機、圓錶加上轉速\n• 油電卡片顯示續航里程\n• 介面設定 → 系統 → 座艙與車輛：新增「儀表板使用原車資料」\n• 說明書更新"
+  "notes": "• FYT 主機：設為預設桌面後，HOME 鍵與方向盤 HOME 鍵自動回到 Zelig，不需用電腦設定\n• 油電：輪子能量流轉向修正，引擎運轉改為火紅色\n• 說明書更新"
 }
