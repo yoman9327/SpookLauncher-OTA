@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
-  "versionName": "1.14.2",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.14.2/Zelig-v1.14.2.apk",
-  "size": 13446181,
-  "sha256": "64a3e439ec57c85024422835f11216f254e20f44ab08e3b870c34f42e6c97ea9",
+  "versionCode": 48,
+  "versionName": "1.15.0",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.0/Zelig-v1.15.0.apk",
+  "size": 13730985,
+  "sha256": "c5481ef57d6bd996392a571a9b5869767f8d051157dcbbfcf8caea33c6ecb29f",
   "minSdk": 24,
-  "notes": "• FYT 主機：設為預設桌面後，HOME 鍵與方向盤 HOME 鍵自動回到 Zelig，不需用電腦設定\n• 油電：輪子能量流轉向修正，引擎運轉改為火紅色\n• 說明書更新"
+  "notes": "• 介面質感優化：卡片、Dock、按鍵與儀表的光影、層次重新調整，版面不變\n• 淺色模式：播放鍵與選取的按鍵維持主題色原色\n• 動畫優化：按鍵、選項切換、數字、儀表與卡片拖曳\n• 修正：拖曳的卡片放開後先彈回再移動\n• 修正：測速警示與導航切換時文字重疊\n• 說明書更新"
 }
