@@ -1,9 +1,9 @@
 {
-  "versionCode": 50,
-  "versionName": "1.15.2",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.2/Zelig-v1.15.2.apk",
+  "versionCode": 51,
+  "versionName": "1.15.3",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.3/Zelig-v1.15.3.apk",
   "size": 13763805,
-  "sha256": "795f64ccab0ebaf9e90610d2aa3d77b2344e2f285c782c17d21a50bf2b88e9d5",
+  "sha256": "a291a11821a4b4a47b44887b7a738747c7c0480fb5dd43ee3ad1c574660b1633",
   "minSdk": 24,
-  "notes": "• 支援 JHY 車機：音量、車速、轉速、車門、冷氣溫度與胎壓（依 CAN 盒與車型而異）\n• JHY 車機停車時自動讀取胎壓（限 Android 10 以下）\n• Dock 音樂鍵可指定開啟的 App，圖示不變\n• CarPlay 鍵自動尋找名稱結尾為 Link 的 App\n• 首頁靜置時減少畫面重繪\n• 修正：系統移除通知時閃退\n• 修正：導航語音播放時，音樂卡片誤顯示 Spotify"
+  "notes": "• 背景光暈：儀表、開放、大字、座艙風格新增主題色光暈（背景選「預設光暈」或「網格」）\n• OVERTAKE 背景同步加入光暈\n• 修正：上述四種風格不顯示「網格」背景"
 }
