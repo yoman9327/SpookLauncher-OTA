@@ -1,9 +1,9 @@
 {
-  "versionCode": 48,
-  "versionName": "1.15.0",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.0/Zelig-v1.15.0.apk",
-  "size": 13730985,
-  "sha256": "c5481ef57d6bd996392a571a9b5869767f8d051157dcbbfcf8caea33c6ecb29f",
+  "versionCode": 50,
+  "versionName": "1.15.2",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.2/Zelig-v1.15.2.apk",
+  "size": 13763805,
+  "sha256": "795f64ccab0ebaf9e90610d2aa3d77b2344e2f285c782c17d21a50bf2b88e9d5",
   "minSdk": 24,
-  "notes": "• 介面質感優化：卡片、Dock、按鍵與儀表的光影、層次重新調整，版面不變\n• 淺色模式：播放鍵與選取的按鍵維持主題色原色\n• 動畫優化：按鍵、選項切換、數字、儀表與卡片拖曳\n• 修正：拖曳的卡片放開後先彈回再移動\n• 修正：測速警示與導航切換時文字重疊\n• 說明書更新"
+  "notes": "• 支援 JHY 車機：音量、車速、轉速、車門、冷氣溫度與胎壓（依 CAN 盒與車型而異）\n• JHY 車機停車時自動讀取胎壓（限 Android 10 以下）\n• Dock 音樂鍵可指定開啟的 App，圖示不變\n• CarPlay 鍵自動尋找名稱結尾為 Link 的 App\n• 首頁靜置時減少畫面重繪\n• 修正：系統移除通知時閃退\n• 修正：導航語音播放時，音樂卡片誤顯示 Spotify"
 }
