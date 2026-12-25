@@ -1,9 +1,9 @@
 {
-  "versionCode": 52,
-  "versionName": "1.15.4",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.4/Zelig-v1.15.4.apk",
-  "size": 13763805,
-  "sha256": "03a489dddbee954e542b6bf872014c7076339954859eca12f591ec0d4f208e17",
+  "versionCode": 53,
+  "versionName": "1.15.5",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.5/Zelig-v1.15.5.apk",
+  "size": 13782661,
+  "sha256": "a837255a02c44360a1c5e80355ee7f6d66c008646de4de0a571909efcddd0a17",
   "minSdk": 24,
-  "notes": "• JHY 車機：修正開機音量為 0 時無法調整音量\n• JHY 車機：音量指令未生效時改用另一種方式重送，仍無回應時顯示提示\n• 車機功能檢查新增 JHY「車機音量值」"
+  "notes": "• 新增 Home 橫條：開啟其他 App 時顯示在畫面最下方，往上滑回到主畫面；在主畫面不顯示\n• 橫條隨背景切換顏色：淺色背景為黑灰色，深色背景為白色。需 Android 11 以上，並在 介面設定 → 系統 → 預設桌面 開啟「橫條隨背景變色」；其他情況為中性灰\n• 橫條沒有出現時，在 介面設定 → 系統 → 預設桌面 →「Home 橫條」按「前往允許」"
 }
