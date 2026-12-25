@@ -1,9 +1,9 @@
 {
-  "versionCode": 53,
-  "versionName": "1.15.5",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.5/Zelig-v1.15.5.apk",
-  "size": 13782661,
-  "sha256": "a837255a02c44360a1c5e80355ee7f6d66c008646de4de0a571909efcddd0a17",
+  "versionCode": 54,
+  "versionName": "1.15.6",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.6/Zelig-v1.15.6.apk",
+  "size": 13799045,
+  "sha256": "facfb3ebb4d2584381626e689bd9edded4a12dfe8a478c3b7e23aa2fed0f81eb",
   "minSdk": 24,
-  "notes": "• 新增 Home 橫條：開啟其他 App 時顯示在畫面最下方，往上滑回到主畫面；在主畫面不顯示\n• 橫條隨背景切換顏色：淺色背景為黑灰色，深色背景為白色。需 Android 11 以上，並在 介面設定 → 系統 → 預設桌面 開啟「橫條隨背景變色」；其他情況為中性灰\n• 橫條沒有出現時，在 介面設定 → 系統 → 預設桌面 →「Home 橫條」按「前往允許」"
+  "notes": "• Home 橫條上滑後停住：開啟 App 分頁，列出使用中的 App。點一下切換，卡片往上滑從清單移除\n• Home 橫條左右滑：在最近使用的 App 之間來回切換\n• 在 介面設定 → 系統 → 預設桌面 →「App 分頁與左右切換」允許「使用情況存取」後，列出所有使用中的 App；未允許時只列出從桌面開啟的 App"
 }
