@@ -1,9 +1,9 @@
 {
-  "versionCode": 54,
-  "versionName": "1.15.6",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.6/Zelig-v1.15.6.apk",
-  "size": 13799045,
-  "sha256": "facfb3ebb4d2584381626e689bd9edded4a12dfe8a478c3b7e23aa2fed0f81eb",
+  "versionCode": 55,
+  "versionName": "1.15.7",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.7/Zelig-v1.15.7.apk",
+  "size": 14366469,
+  "sha256": "1d43f242a08fc0d3c7d1d39d975883c2b54f5ed6f17372b388529fcc8d3772e8",
   "minSdk": 24,
-  "notes": "• Home 橫條上滑後停住：開啟 App 分頁，列出使用中的 App。點一下切換，卡片往上滑從清單移除\n• Home 橫條左右滑：在最近使用的 App 之間來回切換\n• 在 介面設定 → 系統 → 預設桌面 →「App 分頁與左右切換」允許「使用情況存取」後，列出所有使用中的 App；未允許時只列出從桌面開啟的 App"
+  "notes": "• 介面風格增為七種：曜黑、開放、座艙、透光、黑白、柔光、自由。使用經典、儀表、大字的車機，更新後改為曜黑；卡片、Dock、主題色與字型不變\n• 音樂展開新增 Studio 與 Signal\n• 時速儀表板新增性能與機械\n• 地圖展開改為 ATLAS：左側顯示轉彎、抵達時間與時速\n• Home 橫條跟隨手指移動，App 縮成卡片。在主畫面碰到螢幕時才顯示\n• 語音可更換新風格，使用說明書同步更新"
 }
