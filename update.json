@@ -1,9 +1,9 @@
 {
-  "versionCode": 55,
-  "versionName": "1.15.7",
-  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.7/Zelig-v1.15.7.apk",
+  "versionCode": 56,
+  "versionName": "1.15.8",
+  "apk": "https://github.com/yoman9327/SpookLauncher-OTA/releases/download/v1.15.8/Zelig-v1.15.8.apk",
   "size": 14366469,
-  "sha256": "1d43f242a08fc0d3c7d1d39d975883c2b54f5ed6f17372b388529fcc8d3772e8",
+  "sha256": "c4e0b61537ef0e84d2e3f414474046d665ec273c1e8a5a67cb4e0977f6314a1f",
   "minSdk": 24,
-  "notes": "• 介面風格增為七種：曜黑、開放、座艙、透光、黑白、柔光、自由。使用經典、儀表、大字的車機，更新後改為曜黑；卡片、Dock、主題色與字型不變\n• 音樂展開新增 Studio 與 Signal\n• 時速儀表板新增性能與機械\n• 地圖展開改為 ATLAS：左側顯示轉彎、抵達時間與時速\n• Home 橫條跟隨手指移動，App 縮成卡片。在主畫面碰到螢幕時才顯示\n• 語音可更換新風格，使用說明書同步更新"
+  "notes": "• Home 橫條改為貼近螢幕底邊，不再擋住 YouTube 等 App 最下方的按鈕\n• 在其他 App 只接受往上滑：上滑回到主畫面，上滑停住開啟 App 分頁\n• 點到橫條時，橫條讓開 2 秒，再按一次即由 App 接收\n• 左右滑切換 App 改為只在 Zelig 的畫面"
 }
